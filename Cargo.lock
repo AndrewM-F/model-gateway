@@ -1344,7 +1344,7 @@ dependencies = [
 
 [[package]]
 name = "model-gateway"
-version = "0.14.68"
+version = "0.14.69"
 dependencies = [
  "async-stream",
  "axum",

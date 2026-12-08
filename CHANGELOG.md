@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.69](https://github.com/AndrewM-F/model-gateway/compare/v0.14.68...v0.14.69) (2026-12-08)
+
+
+### Documentation
+
+* citation-and-notice ([#348](https://github.com/AndrewM-F/model-gateway/issues/348)) ([a204f38](https://github.com/AndrewM-F/model-gateway/commit/a204f386eba4eab16cb9adbf3970959e51708702))
+
 ## [0.14.68](https://github.com/AndrewM-F/model-gateway/compare/v0.14.67...v0.14.68) (2026-11-24)
 
 
