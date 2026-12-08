@@ -206,4 +206,4 @@ Published GitHub releases automatically publish checksummed native archives (Lin
 
 ## License
 
-Licensed under the GNU Affero General Public License v3.0 or later. See `LICENSE` and `NOTICE`.
+Licensed under the Apache License, Version 2.0. See `LICENSE` and `NOTICE`.
