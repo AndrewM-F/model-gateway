@@ -12,7 +12,7 @@ Each archive contains the `model-gateway` binary, the four example configuration
 The container image is published as:
 
 ```text
-ghcr.io/0xplayerone/model-gateway:v<version>
+ghcr.io/andrewm-f/model-gateway:v<version>
 ```
 
 The image is built for `linux/amd64` and `linux/arm64`.
