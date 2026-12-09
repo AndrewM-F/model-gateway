@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.14.70](https://github.com/AndrewM-F/model-gateway/compare/v0.14.69...v0.14.70) (2026-12-09)
+
+
+### Maintenance
+
+* retire the old handle and keep the community files where each forge reads them ([#351](https://github.com/AndrewM-F/model-gateway/issues/351)) ([44337e2](https://github.com/AndrewM-F/model-gateway/commit/44337e24b68fdbbe616079224b05a0eca8a1deba))
+
 ## [0.14.69](https://github.com/AndrewM-F/model-gateway/compare/v0.14.68...v0.14.69) (2026-12-08)
 
 
